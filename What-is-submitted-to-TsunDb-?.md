@@ -20,7 +20,7 @@ List of the data that is submitted to TsunDb in the latest release of Electronic
     * Chosen difficulty
     * Your fleets data :
         * Ship data (Level, name, id, shiplock, type, speed, fled)
-        * Their equipments (Level, proficiency, slots, expension slots)
+        * Their equipments (Level, proficiency, slots, expansion slots)
     * Data about the current node : 
         * Node type
         * Number of nodes
@@ -36,14 +36,14 @@ List of the data that is submitted to TsunDb in the latest release of Electronic
     * Difficulty played
     * Is the node debuffed ?
     * Is the map cleared ?
-    * Was ressuply drum used ?
+    * Was resupply drum used ?
     * Player formation
     * The raw data received from the server (doesn't include the request)
     * Number of nodes on the map (unlocked)
     * API name for this (part of the) battle
     * Fleets data (includes supports if used) : 
         * Ship data (Level, id, morale, their stats, fuel and ammo left before battle)
-        * Their equipments (Level, proficiency, slots, expension slots)
+        * Their equipments (Level, proficiency, slots, expansion slots)
     * Air base data : 
         * Chosen nodes to strike
         * Planes data (level, proficiency, slots, morale)
